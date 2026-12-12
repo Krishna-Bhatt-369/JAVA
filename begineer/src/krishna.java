@@ -1,0 +1,29 @@
+import java.util.Scanner;
+
+public class krishna {
+    static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+
+        System.out.println("Your name is " + name);
+
+        System.out.print("Enter your age:");
+        int age = sc.nextInt();
+
+        System.out.println("Your age is " + age);
+
+        System.out.print("Enter your location: ");
+        String location = sc.nextLine();
+
+        System.out.println("Location: " + location);
+
+
+
+
+
+
+     sc.close();
+    }
+}
